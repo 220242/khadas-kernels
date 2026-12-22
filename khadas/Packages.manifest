@@ -1,0 +1,91 @@
+Package: khadas-edge-console
+Version: 1
+Depends: kmod-drm-rockchip, kmod-usb-hid, libc
+Provides: khadas-edge-console-any
+Source: /home/runner/work/khadas_edge-openwrt/khadas_edge-openwrt/openwrt/feed/khadas-edge-display
+License: GPL-2.0-only
+Maintainer: Khadas Edge OpenWrt
+Architecture: all
+Installed-Size: 1262
+Description: Login on the HDMI screen (tty1, USB keyboard) and the addresses of the device (web interface URL) printed on the screen when a network interface comes up.
+
+Package: khadas-edge-wifi-firmware
+Version: 2026.06.23-r2
+Depends: libc
+Provides: khadas-edge-wifi-firmware-any
+Source: /home/runner/work/khadas_edge-openwrt/khadas_edge-openwrt/openwrt/feed/khadas-edge-wifi-firmware
+License: Broadcom-proprietary
+URL: https://github.com/khadas/fenix
+Maintainer: Khadas Edge OpenWrt
+Architecture: all
+Installed-Size: 1227823
+Description: Firmware + NVRAM used by Khadas for the onboard module: AP6398S (BCM4359C0, 9.87.51.11.82) and AP6356S (BCM4356A2, 7.35.184.0), with board specific names (loaded first by brcmfmac) and generic names.
+
+Package: khadas-storage
+Version: 1-r1
+Depends: e2fsprogs, f2fsck, fwtool, libc, losetup, partx-utils, resize2fs, sfdisk
+Provides: khadas-storage-any
+Source: /home/runner/work/khadas_edge-openwrt/khadas_edge-openwrt/openwrt/feed/khadas-storage
+License: GPL-2.0-only
+Architecture: aarch64_generic
+Installed-Size: 15680
+Description: - install OpenWrt (copy of the running system or an uploaded image) to a USB SSD, NVMe, eMMC or SD card - boot from NVMe / USB disk: U-Boot script on eMMC / SD prefers an OpenWrt disk on NVMe or USB - expand the root partition and overlay filesystem to the whole disk
+
+Package: khadas-wifi-autoconf
+Version: 1-r1
+Depends: iw, libc, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-uci, wifi-scripts
+Provides: khadas-wifi-autoconf-any
+Source: /home/runner/work/khadas_edge-openwrt/khadas_edge-openwrt/openwrt/feed/khadas-wifi-autoconf
+License: GPL-2.0-only
+Architecture: all
+Installed-Size: 9301
+Description: Configures every detected Wi-Fi radio (onboard AP6398S and PCIe / USB cards: Intel AX200/AX210/BE200, MediaTek, Realtek, Qualcomm) as an access point with a band, channel and HT mode that the driver can really use for AP (no-IR / radar channels are skipped, Intel cards use 2.4 GHz), config: /etc/config/wifiauto
+
+Package: luci-app-docker-apps
+Version: 26.356.51513~98bd979
+Depends: ca-bundle, curl, docker, docker-compose, dockerd, jsonfilter, libc, luci-base
+Provides: luci-app-docker-apps-any
+Source: /home/runner/work/khadas_edge-openwrt/khadas_edge-openwrt/openwrt/feed/luci-app-docker-apps
+License: Apache-2.0
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 32850
+Description: Install Docker apps from a catalog, Docker Hub search, any registry image or a docker-compose file
+
+Package: luci-app-khadas-fwupdate
+Version: 26.356.51513~98bd979
+Depends: ca-bundle, curl, jsonfilter, libc, luci-base
+Provides: luci-app-khadas-fwupdate-any
+Source: /home/runner/work/khadas_edge-openwrt/khadas_edge-openwrt/openwrt/feed/luci-app-khadas-fwupdate
+License: Apache-2.0
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 15651
+Description: Check the GitHub releases for a newer image of this device, download it, verify the SHA256 and flash it with sysupgrade
+
+Package: luci-app-khadas-storage
+Version: 26.356.51513~98bd979
+Depends: khadas-storage, libc, luci-base
+Provides: luci-app-khadas-storage-any
+Source: /home/runner/work/khadas_edge-openwrt/khadas_edge-openwrt/openwrt/feed/luci-app-khadas-storage
+License: Apache-2.0
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 9423
+Description: Khadas Edge storage: install to disk, expand root filesystem
+
+Package: luci-app-zt-gateway
+Version: 26.356.51513~98bd979
+Depends: jsonfilter, libc, luci-base, uclient-fetch, zerotier
+Provides: luci-app-zt-gateway-any
+Source: /home/runner/work/khadas_edge-openwrt/khadas_edge-openwrt/openwrt/feed/luci-app-zt-gateway
+License: Apache-2.0
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 20868
+Description: Share the internet connection with ZeroTier clients (exit node), join a network from my.zerotier.com or run an own ZeroTier network controller
+
